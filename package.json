@@ -1,0 +1,37 @@
+{
+  "name": "algorithmaide-mcp",
+  "version": "0.1.0",
+  "description": "Action-driven MCP server for AlgorithmAide hook profile storage and auto-apply workflows",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "algorithmaide-mcp": "bin/algorithmaide-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "scripts/",
+    "docs/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test --test-concurrency=1",
+    "device:preflight": "node scripts/device-smoke.js preflight",
+    "device:smoke": "node scripts/device-smoke.js smoke",
+    "device:smoke:suite": "node scripts/device-smoke.js smoke-suite",
+    "release:selfcheck": "node scripts/release-selfcheck.js"
+  },
+  "keywords": [
+    "mcp",
+    "android",
+    "hook",
+    "adb"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.1"
+  }
+}
