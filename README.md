@@ -37,32 +37,24 @@ npm run device:smoke:suite -- --target-package <your.package>
 
 ## Quick Start
 
-Install:
+Clone and install dependencies:
 
 ```bash
+git clone https://github.com/vwww-droid/algorithmaide-mcp.git algorithmaide-mcp
+cd algorithmaide-mcp
 npm install
 ```
 
-Start locally:
-
-```bash
-npm start
-```
-
-Run as an npm package:
-
-```bash
-npx algorithmaide-mcp
-```
-
-MCP client config example:
+Configure mcp profile:
 
 ```json
 {
   "mcpServers": {
     "algorithmaide": {
-      "command": "npx",
-      "args": ["-y", "algorithmaide-mcp"]
+      "command": "node",
+      "args": [
+        "/absolute/path/to/algorithmaide-mcp/bin/algorithmaide-mcp.js"
+      ]
     }
   }
 }

@@ -44,18 +44,21 @@ LSPosed、ADB、Frida 脚本替换和运行日志查询封装成一组更稳定�
 ## 安装与启动
 
 ```bash
+git clone https://github.com/vwww-droid/algorithmaide-mcp.git algorithmaide-mcp
+cd algorithmaide-mcp
 npm install
-npm start
 ```
 
-如果要在 MCP client 中注册它，可以使用：
+配置 mcp 文件:
 
 ```json
 {
   "mcpServers": {
     "algorithmaide": {
       "command": "node",
-      "args": ["/absolute/path/to/algorithmaide-mcp/src/server.js"]
+      "args": [
+        "/absolute/path/to/algorithmaide-mcp/bin/algorithmaide-mcp.js"
+      ]
     }
   }
 }
